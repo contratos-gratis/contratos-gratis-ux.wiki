@@ -1,1 +1,1 @@
-(Arquitectura de Informacion)[https://github.com/contratos-gratis/contratos-gratis-ux/wiki/Arquitectura-de-Informaci%C3%B3n]
+- (Arquitectura de Información)[...]
